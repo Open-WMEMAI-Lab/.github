@@ -26,7 +26,7 @@ I am also interested in **AI scientists** capable of autonomously forming mechan
 
 ### Research and Development
 
-My aim is to contribute principled methods and credible scientific evidence toward **lifelong, self-improving, safe, and reliable machine intelligence**—intelligent systems capable of progressively understanding how the world works and using that understanding to reason, discover, plan, and act.
+My aim is to contribute principled methods and credible scientific evidence toward **lifelong, self-improving, safe, and reliable machine intelligence**, intelligent systems capable of progressively understanding how the world works and using that understanding to reason, discover, plan, and act.
 
 ---
 
